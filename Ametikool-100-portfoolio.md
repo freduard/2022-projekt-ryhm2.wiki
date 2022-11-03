@@ -22,6 +22,7 @@ Grupi liikmed:
 - Koodi kirjutamine
 - Uute lahenduste katsetamine
 - Erinevate branchide kokku liitmine
+- Disainimine
 
 3.päev
 
@@ -37,13 +38,15 @@ Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 * Mardo Mai - Ei, olin väga rahul enda ülesandega.
 * Martin Joosep Reiljan - Ei, olin rahul oma ülesandega.
 * Otto Nuum - Ei, olin rahul oma ülesandega.
+* Merilyn Tohv - Olin oma ülesannetega rahul.
 
 Üks pehme oskus, mida õppisin ja endas arendasin.
 * Fredy Ait - Sain kõvasti arendada tiimi juhtimise oskust.
 * Liana Mikk - Kuna tegu oli mu esimese projektipäevaga sain hea ettekujutuse, kuidas need üleüldse toimima peaks ning kuidas tiimiga ühise eesmärgi nimel töötada.
 * Mardo Mai - Ma õppisin kuidas tiimis töötada ja julgen küsimusi küsida.
 * Martin Joosep Reiljan - Õppisin teiste inimestega suhelta rohkem, ja küsimusi küsida rohkem.
-* Otto Nuum - Ma õppisin paremini teistega koostöötama.
+* Otto Nuum - Ma õppisin paremini teistega koos töötama.
+* Merilyn Tohv - Õppisin paremini teisi kuulama ja ülesandeid sruktureerima.
 
 
 Üks tehniline oskus, mida õppisin ja endas arendasin.
@@ -52,3 +55,4 @@ Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 * Mardo Mai - Oskan paremini CSS'i ja HTML'i kasutada.
 * Martin Joosep Reiljan - Oskan rohkem CSS ja HTML kastuada.
 * Otto Nuum - Oskan rohkem CSS ja HTML kastuada.
+* Merilyn Tohv - Oskan paremini HTML'i ja CSS'i kasutada.
