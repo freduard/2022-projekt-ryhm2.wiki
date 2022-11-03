@@ -33,9 +33,12 @@ Küsimused tiimiliikmetele:
 
 Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 * Fredy Ait - Ei, olin rahul oma ülesandega.
+* Liana Mikk - Ei, olin enda ülesandega rahul.
 
 Üks pehme oskus, mida õppisin ja endas arendasin.
 * Fredy Ait - Sain kõvasti arendada tiimi juhtimise oskust.
+* Liana Mikk - Kuna tegu oli mu esimese projektipäevaga sain hea ettekujutuse, kuidas need üleüldse toimima peaks ning kuidas tiimiga ühise eesmärgi nimel töötada.
 
 Üks tehniline oskus, mida õppisin ja endas arendasin.
 * Fredy Ait - Sain meelde tuletada kuidas vanilla CSS'i kasutada.
+* Liana Mikk - Sain Ubuntuga veidi rohkem familiaarseks.
