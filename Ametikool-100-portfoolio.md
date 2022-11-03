@@ -32,10 +32,10 @@ Ubuntu, Visual Studio Code, Slack, Github, Figma.
 Küsimused tiimiliikmetele:
 
 Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
-Fredy Ait - Ei, olin rahul oma ülesandega.
+* Fredy Ait - Ei, olin rahul oma ülesandega.
 
 Üks pehme oskus, mida õppisin ja endas arendasin.
-Fredy Ait - Sain kõvasti arendada tiimi juhtimise oskust.
+* Fredy Ait - Sain kõvasti arendada tiimi juhtimise oskust.
 
 Üks tehniline oskus, mida õppisin ja endas arendasin.
-Fredy Ait - Sain meelde tuletada kuidas vanilla CSS'i kasutada.
+* Fredy Ait - Sain meelde tuletada kuidas vanilla CSS'i kasutada.
