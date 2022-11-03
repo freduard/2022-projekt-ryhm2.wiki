@@ -48,7 +48,7 @@ Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 * Martin Joosep Reiljan - Õppisin teiste inimestega suhelta rohkem, ja küsimusi küsida rohkem.
 * Otto Nuum - Ma õppisin paremini teistega koos töötama.
 * Merilyn Tohv - Õppisin paremini teisi kuulama ja ülesandeid sruktureerima.
-* Nathan Raielo - 
+* Nathan Raielo - Õppisin kuidas tiimi kaaslastega rääkida.
 
 Üks tehniline oskus, mida õppisin ja endas arendasin.
 * Fredy Ait - Sain meelde tuletada kuidas vanilla CSS'i kasutada.
