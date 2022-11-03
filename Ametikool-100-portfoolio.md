@@ -19,7 +19,9 @@ Grupi liikmed:
 - Koodi kirjutamine
 
 2.päev
-
+- Koodi kirjutamine
+- Uute lahenduste katsetamine
+- Erinevate branchide kokku liitmine
 
 3.päev
 
@@ -28,6 +30,7 @@ Töövahendid:
 Ubuntu, Visual Studio Code, Slack, Github, Figma.
 
 Küsimused tiimiliikmetele:
+
 Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 
 Üks pehme oskus, mida õppisin ja endas arendasin.
