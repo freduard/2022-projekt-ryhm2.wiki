@@ -39,6 +39,7 @@ Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 * Martin Joosep Reiljan - Ei, olin rahul oma ülesandega.
 * Otto Nuum - Ei, olin rahul oma ülesandega.
 * Merilyn Tohv - Olin oma ülesannetega rahul.
+* Nathan Raielo - Ei, olin rahul oma ülesandega.
 
 Üks pehme oskus, mida õppisin ja endas arendasin.
 * Fredy Ait - Sain kõvasti arendada tiimi juhtimise oskust.
@@ -47,7 +48,7 @@ Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 * Martin Joosep Reiljan - Õppisin teiste inimestega suhelta rohkem, ja küsimusi küsida rohkem.
 * Otto Nuum - Ma õppisin paremini teistega koos töötama.
 * Merilyn Tohv - Õppisin paremini teisi kuulama ja ülesandeid sruktureerima.
-
+* Nathan Raielo - 
 
 Üks tehniline oskus, mida õppisin ja endas arendasin.
 * Fredy Ait - Sain meelde tuletada kuidas vanilla CSS'i kasutada.
@@ -56,3 +57,4 @@ Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 * Martin Joosep Reiljan - Oskan rohkem CSS ja HTML kastuada.
 * Otto Nuum - Oskan rohkem CSS ja HTML kastuada.
 * Merilyn Tohv - Oskan paremini HTML'i ja CSS'i kasutada.
+* Nathan Raielo - Tuletasin meelde figma kasutamist.
